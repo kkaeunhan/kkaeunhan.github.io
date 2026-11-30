@@ -23,11 +23,7 @@ window.SITE = {
      Previously, I was a Data &amp; Analytics Intern at
      <a href="https://www.eventim.com/" target="_blank" rel="noopener">Eventim USA</a>.`,
 
-    `My research interests lie at the intersection of computer vision and machine learning,
-     with a particular focus on 3D vision and generative models. More recently, I have become
-     interested in world models and physical simulation through my exposure to digital twins in industry.
-     My goal is to build models that understand the physical world and enable practical
-     intelligence in robotics.`,
+    `My research began at the intersection of computer vision and machine learning, particularly 3D vision and generative models. More recently, I have become interested in agentic approaches in vision, and working with agentic frameworks has drawn me toward orchestrating LLM and VLM agents built on specialized models. My goal is to develop agent technologies that meet the practical needs of diverse industries and enhance productivity.`,
 
     `If you have any questions or suggestions, please feel free to contact me via email
      (<a href="mailto:esther_han@i.ewha.ac.kr">esther_han@i.ewha.ac.kr</a>) or
