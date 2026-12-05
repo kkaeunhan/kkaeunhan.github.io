@@ -73,6 +73,41 @@
       .join("");
   }
 
+  // ----- Projects (있을 때만 표시) -----
+  if (S.projects && S.projects.length) {
+    $("projects-section").hidden = false;
+    $("projects").innerHTML = S.projects
+      .map((p) => {
+        const linkEntries = Object.entries(p.links || {});
+        const links = linkEntries
+          .map(([k, url]) => {
+            const label = k === "pdf" ? "PDF" : k.charAt(0).toUpperCase() + k.slice(1);
+            return `<a class="proj-link" href="${url}" target="_blank" rel="noopener">${icon(k)}<span>${label}</span></a>`;
+          })
+          .join("");
+        const bullets = (p.bullets || [])
+          .map((b) => `<li>${esc(b)}</li>`)
+          .join("");
+        const img = p.image
+          ? `<img class="proj-img" src="${p.image}" alt="teaser ${esc(p.title)}">`
+          : "";
+        return `
+        <article class="proj">
+          ${img}
+          <div class="proj-body">
+            <div class="proj-header">
+              <h3 class="proj-title">${esc(p.title)}</h3>
+              <span class="proj-period meta">${esc(p.period)}</span>
+            </div>
+            <div class="proj-meta meta">Contribution: ${esc(p.contribution)} &nbsp;|&nbsp; Tech Stack: ${esc(p.stack)}</div>
+            <ul class="proj-bullets">${bullets}</ul>
+            ${links ? `<div class="proj-links">${links}</div>` : ""}
+          </div>
+        </article>`;
+      })
+      .join("");
+  }
+
   // ----- Education / Honors / Activities 공통 -----
   const renderItems = (items) =>
     items
