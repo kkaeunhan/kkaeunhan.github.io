@@ -100,17 +100,11 @@ h2 {
 .pub-authors { font-size: 0.97rem; line-height: 1.6; }
 
 /* ===== Projects ===== */
-.proj { display: flex; gap: 24px; margin-bottom: 32px; padding-bottom: 28px; border-bottom: 1px solid var(--line); align-items: flex-start; }
+.proj { display: flex; gap: 24px; margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid var(--line); align-items: center; }
 .proj:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
-.proj-img { width: 200px; flex: none; border-radius: 4px; object-fit: cover; }
+.proj-img { width: 180px; flex: none; border-radius: 4px; object-fit: cover; box-shadow: 0 0 0 1px var(--line); }
 .proj-body { flex: 1; min-width: 0; }
-.proj-header { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
-.proj-title { font-size: 1.05rem; font-weight: 600; margin: 0; line-height: 1.5; }
-.proj-period { white-space: nowrap; }
-.proj-meta { margin-top: 4px; font-size: 0.95rem; }
-.proj-bullets { margin: 10px 0 0; padding-left: 22px; }
-.proj-bullets li { margin-bottom: 6px; line-height: 1.7; }
-.proj-links { display: flex; gap: 14px; margin-top: 10px; }
+.proj-links { display: flex; gap: 14px; margin-top: 6px; }
 .proj-link { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); font-size: 0.95rem; }
 .proj-link:hover { color: var(--accent); text-decoration: none; }
 .proj-link .icon { width: 16px; height: 16px; }

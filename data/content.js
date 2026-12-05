@@ -63,12 +63,6 @@ window.SITE = {
       title: "Image-based Classification and Captioning for Recycling Used Clothing",
       image: "images/projects/image-classification.png",   // 이미지 파일을 이 경로에 넣으세요
       period: "Jun. 2025",
-      contribution: "50%",
-      stack: "Python, GCP, PyTorch, Hugging Face, Gradio",
-      bullets: [
-        "Developed a vision pipeline for recyclable clothing assessment using 9K image and label pairs, applying YOLOv8 to detect clothing contamination and classify items into reuse, recycle, and dispose categories.",
-        "Fine-tuned BLIP for clothing image captioning and combined visual recognition with language generation to automatically describe clothing conditions and recycling feasibility.",
-      ],
       links: {
         github: "https://github.com/Solvlytics/clothes-recycle-vision",
         // pdf: "assets/pdfs/image-classification.pdf",   // PDF 파일을 추가한 뒤 주석 해제
@@ -78,12 +72,6 @@ window.SITE = {
       title: "Situational Restaurant Recommendation via LLM Review Analysis",
       image: "images/projects/situational-restaurant.png",   // 이미지 파일을 이 경로에 넣으세요
       period: "Mar. 2025 – May 2025",
-      contribution: "30%",
-      stack: "Python, Playwright, MongoDB, LLM API, FastAPI, React.js, Tableau",
-      bullets: [
-        "Identified limitations in conventional restaurant recommendations that rely on star ratings and keywords without reflecting visit situations, and crawled 1.7M+ Seoul restaurant reviews into MongoDB.",
-        "Designed an LLM pipeline that converts unstructured reviews into situational profiles for each restaurant, turning qualitative feedback into actionable insights.",
-      ],
       links: {
         github: "https://github.com/orgs/DE-Project1/repositories",
         // pdf: "assets/pdfs/situational-restaurant.pdf",   // PDF 파일을 추가한 뒤 주석 해제
