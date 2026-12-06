@@ -80,18 +80,15 @@
       .map((p) => {
         const links = Object.entries(p.links || {})
           .map(([k, url]) => {
-            const label = k === "pdf" ? "PDF" : k.charAt(0).toUpperCase() + k.slice(1);
+            const label = k === "pdf" ? "PDF" : "Code";
             return `<a class="proj-link" href="${url}" target="_blank" rel="noopener">${icon(k)}<span>${label}</span></a>`;
           })
           .join("");
-        const img = p.image
-          ? `<img class="proj-img" src="${p.image}" alt="teaser ${esc(p.title)}">`
-          : "";
         return `
         <article class="proj">
-          ${img}
           <div class="proj-body">
             <div class="item-title"><b>${esc(p.title)}</b>${p.period ? ` <span class="meta">· ${esc(p.period)}</span>` : ""}</div>
+            ${p.details && p.details.length ? `<ul class="sub">${p.details.map((d) => `<li>${esc(d)}</li>`).join("")}</ul>` : ""}
             ${links ? `<div class="proj-links">${links}</div>` : ""}
           </div>
         </article>`;

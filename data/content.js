@@ -61,20 +61,20 @@ window.SITE = {
   projects: [
     {
       title: "Image-based Classification and Captioning for Recycling Used Clothing",
-      image: "images/projects/image-classification.png",   // 이미지 파일을 이 경로에 넣으세요
       period: "Jun. 2025",
+      details: ["Deep Learning Course Project"],
       links: {
         github: "https://github.com/Solvlytics/clothes-recycle-vision",
-        // pdf: "assets/pdfs/image-classification.pdf",   // PDF 파일을 추가한 뒤 주석 해제
+        pdf: "assets/pdfs/image-classification.pdf",
       },
     },
     {
       title: "Situational Restaurant Recommendation via LLM Review Analysis",
-      image: "images/projects/situational-restaurant.png",   // 이미지 파일을 이 경로에 넣으세요
       period: "Mar. 2025 – May 2025",
+      details: ["Data Engineering Course Project"],
       links: {
         github: "https://github.com/orgs/DE-Project1/repositories",
-        // pdf: "assets/pdfs/situational-restaurant.pdf",   // PDF 파일을 추가한 뒤 주석 해제
+        pdf: "assets/pdfs/situational-restaurant.pdf",
       },
     },
   ],
