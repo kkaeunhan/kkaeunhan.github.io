@@ -78,18 +78,16 @@
     $("projects-section").hidden = false;
     $("projects").innerHTML = S.projects
       .map((p) => {
-        const links = Object.entries(p.links || {})
-          .map(([k, url]) => {
-            const label = k === "pdf" ? "PDF" : "Code";
-            return `<a class="proj-link" href="${url}" target="_blank" rel="noopener">${icon(k)}<span>${label}</span></a>`;
-          })
+        const linkOrder = ["github", "pdf"];
+        const links = linkOrder
+          .filter((k) => p.links && p.links[k])
+          .map((k) => `<a class="proj-link" href="${p.links[k]}" target="_blank" rel="noopener" title="${k === "pdf" ? "PDF" : "Code"}">${icon(k)}</a>`)
           .join("");
         return `
         <article class="proj">
           <div class="proj-body">
-            <div class="item-title"><b>${esc(p.title)}</b>${p.period ? ` <span class="meta">· ${esc(p.period)}</span>` : ""}</div>
+            <div class="item-title"><b>${esc(p.title)}</b>${p.period ? ` <span class="meta">· ${esc(p.period)}</span>` : ""}${links ? `<span class="proj-links">${links}</span>` : ""}</div>
             ${p.details && p.details.length ? `<ul class="sub">${p.details.map((d) => `<li>${esc(d)}</li>`).join("")}</ul>` : ""}
-            ${links ? `<div class="proj-links">${links}</div>` : ""}
           </div>
         </article>`;
       })
