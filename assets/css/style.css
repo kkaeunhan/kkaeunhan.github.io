@@ -104,10 +104,10 @@ h2 {
 .proj:last-child { margin-bottom: 0; }
 .proj-body { flex: 1; min-width: 0; }
 .proj-body .sub { margin: 0; padding-left: 22px; list-style: circle; color: var(--muted); font-size: 0.97rem; }
-.proj-links { display: inline-flex; gap: 6px; margin-left: 6px; vertical-align: middle; }
-.proj-link { display: inline-flex; align-items: center; color: var(--text); }
+.proj-links { display: inline-flex; gap: 8px; margin-left: 8px; vertical-align: middle; }
+.proj-link { display: inline-flex; align-items: center; color: var(--muted); }
 .proj-link:hover { color: var(--accent); text-decoration: none; }
-.proj-link .icon { width: 15px; height: 15px; }
+.proj-link .icon { width: 14px; height: 14px; }
 
 /* ===== Education / Honors / Activities ===== */
 .item-list { padding-left: 22px; margin: 0; }

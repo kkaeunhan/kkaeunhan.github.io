@@ -86,7 +86,7 @@
         return `
         <article class="proj">
           <div class="proj-body">
-            <div class="item-title"><b>${esc(p.title)}</b>${links ? `<span class="proj-links">${links}</span>` : ""}${p.period ? ` <span class="meta">· ${esc(p.period)}</span>` : ""}</div>
+            <div class="item-title"><b>${esc(p.title)}</b>${p.period ? ` <span class="meta">· ${esc(p.period)}</span>` : ""}${links ? `<span class="proj-links">${links}</span>` : ""}</div>
             ${p.details && p.details.length ? `<ul class="sub">${p.details.map((d) => `<li>${esc(d)}</li>`).join("")}</ul>` : ""}
           </div>
         </article>`;
