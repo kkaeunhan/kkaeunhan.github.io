@@ -62,19 +62,19 @@ window.SITE = {
     {
       title: "Image-based Classification and Captioning for Recycling Used Clothing",
       period: "Jun. 2025",
-      details: ["Deep Learning Course Project"],
+      details: ["Deep Learning Course"],
       links: {
-        github: "https://github.com/Solvlytics/clothes-recycle-vision",
         pdf: "assets/pdfs/image-classification.pdf",
+        github: "https://github.com/Solvlytics/clothes-recycle-vision",
       },
     },
     {
       title: "Situational Restaurant Recommendation via LLM Review Analysis",
       period: "Mar. 2025 – May 2025",
-      details: ["Data Engineering Course Project"],
+      details: ["Data Engineering Course"],
       links: {
-        github: "https://github.com/orgs/DE-Project1/repositories",
         pdf: "assets/pdfs/situational-restaurant.pdf",
+        github: "https://github.com/orgs/DE-Project1/repositories",
       },
     },
   ],

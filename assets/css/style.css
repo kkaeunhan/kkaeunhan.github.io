@@ -100,14 +100,14 @@ h2 {
 .pub-authors { font-size: 0.97rem; line-height: 1.6; }
 
 /* ===== Projects ===== */
-.proj { display: flex; gap: 24px; margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid var(--line); align-items: center; }
-.proj:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
-.proj-img { width: 180px; flex: none; border-radius: 4px; object-fit: cover; box-shadow: 0 0 0 1px var(--line); }
+.proj { display: flex; gap: 24px; margin-bottom: 10px; align-items: center; }
+.proj:last-child { margin-bottom: 0; }
 .proj-body { flex: 1; min-width: 0; }
-.proj-links { display: flex; gap: 14px; margin-top: 6px; }
-.proj-link { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); font-size: 0.95rem; }
-.proj-link:hover { color: var(--accent); text-decoration: none; }
-.proj-link .icon { width: 16px; height: 16px; }
+.proj-body .sub { margin: 0; padding-left: 22px; list-style: circle; color: var(--muted); font-size: 0.97rem; }
+.proj-links { display: flex; gap: 8px; margin-top: 8px; }
+.proj-link { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); font-size: 0.9rem; padding: 3px 10px; border: 1px solid var(--line); border-radius: 6px; }
+.proj-link:hover { color: var(--accent); border-color: var(--accent); text-decoration: none; }
+.proj-link .icon { width: 14px; height: 14px; }
 
 /* ===== Education / Honors / Activities ===== */
 .item-list { padding-left: 22px; margin: 0; }
@@ -130,6 +130,4 @@ h2 {
   .logo { max-width: 90px; max-height: 70px; }
   .pub { flex-direction: column; }
   .pub-img { width: 100%; }
-  .proj { flex-direction: column; }
-  .proj-img { width: 100%; }
 }
