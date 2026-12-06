@@ -62,7 +62,7 @@ window.SITE = {
     {
       title: "Image-based Classification and Captioning for Recycling Used Clothing",
       period: "Jun. 2025",
-      details: ["Deep Learning Course"],
+      details: ["Fine-tuned YOLOv8 and BLIP to detect contamination, classify recyclability, and caption the condition of used clothing."],
       links: {
         pdf: "assets/pdfs/image-classification.pdf",
         github: "https://github.com/Solvlytics/clothes-recycle-vision",
@@ -71,7 +71,7 @@ window.SITE = {
     {
       title: "Situational Restaurant Recommendation via LLM Review Analysis",
       period: "Mar. 2025 – May 2025",
-      details: ["Data Engineering Course"],
+      details: ["LLM-based restaurant recommendation that matches places to users' visit situations, extracted from unstructured reviews."],
       links: {
         pdf: "assets/pdfs/situational-restaurant.pdf",
         github: "https://github.com/orgs/DE-Project1/repositories",
